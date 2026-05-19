@@ -1,0 +1,12 @@
+MiniUserManagement/
+│
+├── Main.java
+├── model/
+│   ├── User.java
+│   └── Role.java
+│
+├── service/
+│   └── UserService.java
+│
+└── util/
+    └── InputUtil.java
